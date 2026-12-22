@@ -1,8 +1,6 @@
 # Loan-Approval-Prediction
 This project uses Machine Learning algorithms to predict loan approval based on applicant details such as income, education, employment status, credit history, and loan amount. It involves data preprocessing, exploratory data analysis, model training, and evaluation to classify loan applications as approved or rejected.
 
-# Loan Approval Prediction using Machine Learning
-
 ## About the Project
 
 Getting a loan approved is an important process for people who need financial support. Banks usually check different details of an applicant, such as income, education, employment status, credit history and loan amount before making a decision.
